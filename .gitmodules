@@ -1,0 +1,8 @@
+[submodule "CuEVM"]
+	path = CuEVM
+	url = https://github.com/minhhn2910/CuEVM.git
+	branch = v2
+[submodule "medusa-cuevm"]
+	path = medusa-cuevm
+	url = https://github.com/minhhn2910/medusa-cuevm.git
+	branch = gpu

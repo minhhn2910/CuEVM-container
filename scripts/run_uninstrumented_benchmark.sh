@@ -1,0 +1,1 @@
+./binaries/CuEVM/CuEVM_notrace --output test.json --input /app/uninstrumented-EVM-experiment/data/erc20_transfer_basic_usdt.json --clones 500000

@@ -1,0 +1,17 @@
+# Python dependencies for the cuevm-container benchmarker image.
+# Installed inside the Docker image (see CUDA-Dockerfile).
+#
+# Forked/branch-pinned packages:
+#   - solc-json-parser  (sbip-sg/solc-json-parser, branch: main)
+#   - crytic-compile    (minhhn2910/crytic-compile, branch: etherscan-offline)
+#   - slither-analyzer  (minhhn2910/slither,         branch: small-fix)
+git+https://github.com/sbip-sg/solc-json-parser.git@main#egg=solc-json-parser
+git+https://github.com/minhhn2910/crytic-compile.git@etherscan-offline#egg=crytic-compile
+git+https://github.com/minhhn2910/slither.git@small-fix#egg=slither-analyzer
+
+# Auxiliary Python packages used by the benchmark/analysis scripts.
+beautifulsoup4
+lxml
+matplotlib
+numpy
+pandas

@@ -1,0 +1,7 @@
+*.log
+test-results/
+raw-logs/
+work_dir/
+crytic-export/
+/debug-medusa/
+target/
